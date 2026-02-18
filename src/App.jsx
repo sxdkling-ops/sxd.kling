@@ -12,6 +12,8 @@ import Articles from "./pages/Articles";
 import Skills from "./pages/Skills";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
+import Chatbot from "./components/Chatbot";
+
 
 import { useScrollToTop } from "./hooks/useScrollToTop";
 
@@ -46,7 +48,7 @@ export default function App() {
       </main>
 
       <Footer />
-
+<Chatbot />
       <div className="fixed bottom-8 right-8 z-40 md:hidden">
         <button
           onClick={() => setActivePage("contact")}
